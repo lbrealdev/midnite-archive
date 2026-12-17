@@ -126,7 +126,7 @@ fn collect_renames(directory: &Path, extensions: &[String], recursive: bool) -> 
 fn display_rename_table(renames: &RenameList) {
     let mut table = Table::new();
     table
-        .load_preset(UTF8_FULL)
+        .load_style(UTF8_FULL)
         .set_header(vec!["Source", "Renamed"]);
 
     for (source_path, new_name) in renames {
